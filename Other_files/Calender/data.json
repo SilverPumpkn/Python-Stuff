@@ -1,0 +1,149 @@
+{
+    "value_ID": "AjT3C9HH362kLRkmR00r",
+    "result": [
+        {
+            "title": "THIS IS FOR Vancouver World Tour (day 1) @ Rogers Arena",
+            "start": "2026-01-10T13:00:00",
+            "color": "#bff",
+            "id": "260109_tFuX0y",
+            "created_at": "2025-09-30T10:02:55.000Z",
+            "last_updated": "2025-10-16T17:41:00.000Z",
+            "level": "major"
+        },
+        {
+            "title": "THIS IS FOR Seattle World Tour (day 1) @ Climate Pledge Arena",
+            "start": "2026-01-14T13:00:00",
+            "color": "#bff",
+            "id": "260113_1y584J",
+            "created_at": "2025-09-30T10:04:16.000Z",
+            "last_updated": "2025-10-16T17:45:18.000Z",
+            "level": "major"
+        },
+        {
+            "title": "THIS IS FOR North America World Tour (day 1) @ Oakland Arena",
+            "start": "2026-01-18T13:00:00",
+            "color": "#bff",
+            "id": "260117_jaO50Y",
+            "created_at": "2025-09-30T10:06:20.000Z",
+            "last_updated": "2025-12-15T09:54:02.000Z",
+            "level": "major"
+        },
+        {
+            "title": "THIS IS FOR Los Angeles World Tour (day 2) @ Kia Forum",
+            "start": "2026-01-23T13:00:00",
+            "color": "#bff",
+            "id": "260122_Yw5PlF",
+            "created_at": "2025-09-30T10:08:16.000Z",
+            "last_updated": "2025-10-16T17:54:53.000Z",
+            "level": "major"
+        },
+        {
+            "title": "THIS IS FOR Los Angeles World Tour (day 3) @ Kia Forum",
+            "start": "2026-01-25T13:00:00",
+            "color": "#bff",
+            "id": "260124_sxStSJ",
+            "created_at": "2025-09-30T10:09:01.000Z",
+            "last_updated": "2025-10-16T17:54:54.000Z",
+            "level": "major"
+        },
+        {
+            "title": "THIS IS FOR Phoenix World Tour @ Mortgage Matchup Center (PHX Arena)",
+            "start": "2026-01-29T12:00:00",
+            "color": "#bff",
+            "id": "260128_Zim0Uu",
+            "created_at": "2025-09-30T10:12:30.000Z",
+            "last_updated": "2025-12-15T09:56:33.000Z",
+            "level": "major"
+        },
+        {
+            "title": "THIS IS FOR North America World Tour (day 2) @ Oakland Arena",
+            "start": "2026-01-19T13:00:00",
+            "color": "#bff",
+            "id": "260119_81M27c",
+            "created_at": "2025-10-09T10:24:44.000Z",
+            "last_updated": "2025-12-15T09:54:22.000Z",
+            "level": "major"
+        },
+        {
+            "title": "THIS IS FOR Los Angeles World Tour (day 4) @ Kia Forum",
+            "start": "2026-01-26T13:00:00",
+            "color": "#bff",
+            "id": "260126_V4pkQS",
+            "created_at": "2025-10-09T10:26:46.000Z",
+            "last_updated": "2025-10-16T17:54:56.000Z",
+            "level": "major"
+        },
+        {
+            "title": "THIS IS FOR Vancouver World Tour (day 2) @ Rogers Arena",
+            "start": "2026-01-11T13:00:00",
+            "color": "#bff",
+            "id": "260111_3IJfC7",
+            "created_at": "2025-10-13T07:24:42.000Z",
+            "last_updated": "2025-10-16T17:43:54.000Z",
+            "level": "major"
+        },
+        {
+            "title": "THIS IS FOR Seattle World Tour (day 2) @ Climate Pledge Arena",
+            "start": "2026-01-15T13:00:00",
+            "color": "#bff",
+            "id": "260115_K0o1LI",
+            "created_at": "2025-10-13T13:44:21.000Z",
+            "last_updated": "2025-10-16T17:45:20.000Z",
+            "level": "major"
+        },
+        {
+            "title": "THIS IS FOR Los Angeles World Tour (day 1) @ Kia Forum",
+            "start": "2026-01-22T13:00:00",
+            "color": "#bff",
+            "id": "260122_7GEpK3",
+            "created_at": "2025-10-13T13:47:18.000Z",
+            "last_updated": "2025-10-16T17:53:17.000Z",
+            "level": "major"
+        },
+        {
+            "title": "[TV] JTBC \"Love Me\" EPs.5 & 6 (Dahyun)",
+            "start": "2026-01-02T20:50:00",
+            "color": "#f77",
+            "id": "260102_uI16C9",
+            "created_at": "2025-11-19T21:16:36.000Z",
+            "last_updated": "2025-12-25T01:36:41.000Z",
+            "level": "major"
+        },
+        {
+            "title": "[TV] JTBC \"Love Me\" EPs.7 & 8 (Dahyun)",
+            "start": "2026-01-09T20:50:00",
+            "color": "#f77",
+            "id": "260109_dGv096",
+            "created_at": "2025-11-19T21:18:46.000Z",
+            "last_updated": "2025-12-25T01:36:52.000Z",
+            "level": "major"
+        },
+        {
+            "title": "[TV] JTBC \"Love Me\" EPs.9 & 10 (Dahyun)",
+            "start": "2026-01-16T20:50:00",
+            "color": "#f77",
+            "id": "260116_qrqOGG",
+            "created_at": "2025-11-19T21:20:13.000Z",
+            "last_updated": "2025-12-25T01:37:05.000Z",
+            "level": "major"
+        },
+        {
+            "title": "[TV] JTBC \"Love Me\" EPs.11 & 12 (Dahyun)",
+            "start": "2026-01-23T20:50:00",
+            "color": "#f77",
+            "id": "260123_U8yy99",
+            "created_at": "2025-11-19T21:21:06.000Z",
+            "last_updated": "2025-12-25T01:37:13.000Z",
+            "level": "major"
+        },
+        {
+            "title": "🩷HAPPY NEW YEAR, ONCE🩷",
+            "start": "2026-01-01T00:00:00",
+            "color": "#fe7",
+            "id": "260101_tmMtJ6",
+            "created_at": "2025-12-31T06:35:15.000Z",
+            "last_updated": "2025-12-31T06:35:15.000Z",
+            "level": "major"
+        }
+    ]
+}

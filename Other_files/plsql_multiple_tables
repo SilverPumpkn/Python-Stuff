@@ -1,0 +1,43 @@
+-- Create a PL/SQL procedure to check if a value exists in both Table A and Table B
+CREATE OR REPLACE PROCEDURE check_value_in_tables(
+    p_input_value IN VARCHAR2
+) AS
+    v_value_to_check VARCHAR2(100);
+    v_comment VARCHAR2(100);
+    v_count_in_table_a NUMBER;
+    v_count_in_table_b NUMBER;
+BEGIN
+    -- Split the input into value_to_check and comment
+    v_value_to_check := SUBSTR(p_input_value, 1, INSTR(p_input_value, ',') - 1);
+    v_comment := SUBSTR(p_input_value, INSTR(p_input_value, ',') + 1);
+
+    -- Check if the value exists in Table A
+    EXECUTE IMMEDIATE 'SELECT COUNT(*) FROM TableA WHERE COLUMN_NAME_IN_TABLE_A = :1'
+    INTO v_count_in_table_a
+    USING v_value_to_check;
+
+    -- Check if the value exists in Table B
+    EXECUTE IMMEDIATE 'SELECT COUNT(*) FROM TableB WHERE COLUMN_NAME_IN_TABLE_B = :1'
+    INTO v_count_in_table_b
+    USING v_value_to_check;
+
+    -- Display the result
+    IF v_count_in_table_a > 0 AND v_count_in_table_b > 0 THEN
+        v_comment := v_comment || ' found in Table A and Table B.';
+    ELSIF v_count_in_table_a > 0 THEN
+        v_comment := v_comment || ' found in Table A but not in Table B.';
+    ELSIF v_count_in_table_b > 0 THEN
+        v_comment := v_comment || ' found in Table B but not in Table A.';
+    ELSE
+        v_comment := v_comment || ' not found in both Table A and Table B.';
+    END IF;
+
+    DBMS_OUTPUT.PUT_LINE(v_comment);
+EXCEPTION
+    WHEN NO_DATA_FOUND THEN
+        v_comment := v_comment || ' not found in both Table A and Table B.';
+        DBMS_OUTPUT.PUT_LINE(v_comment);
+    WHEN OTHERS THEN
+        DBMS_OUTPUT.PUT_LINE('An error occurred: ' || SQLERRM);
+END;
+/

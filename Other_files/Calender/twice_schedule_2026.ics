@@ -1,0 +1,153 @@
+BEGIN:VCALENDAR
+                VERSION:2.0
+                PRODID:-//Twicehub TWICE Schedule//EN
+                CALSCALE:GREGORIAN
+                METHOD:PUBLISH
+                X-WR-CALNAME:TWICE Schedule
+                X-WR-TIMEZONE:UTC
+
+                BEGIN:VEVENT
+                DTSTART:20260110T040000Z
+                DTEND:20260110T070000Z
+                DTSTAMP:20260111T134207Z
+                UID:260109_tFuX0y@twicehub
+                SUMMARY:THIS IS FOR Vancouver World Tour (day 1) @ Rogers Arena
+                DESCRIPTION:Source: Twicehub
+                END:VEVENT
+                
+BEGIN:VEVENT
+                DTSTART:20260114T040000Z
+                DTEND:20260114T070000Z
+                DTSTAMP:20260111T134207Z
+                UID:260113_1y584J@twicehub
+                SUMMARY:THIS IS FOR Seattle World Tour (day 1) @ Climate Pledge Arena
+                DESCRIPTION:Source: Twicehub
+                END:VEVENT
+                
+BEGIN:VEVENT
+                DTSTART:20260118T040000Z
+                DTEND:20260118T070000Z
+                DTSTAMP:20260111T134207Z
+                UID:260117_jaO50Y@twicehub
+                SUMMARY:THIS IS FOR North America World Tour (day 1) @ Oakland Arena
+                DESCRIPTION:Source: Twicehub
+                END:VEVENT
+                
+BEGIN:VEVENT
+                DTSTART:20260123T040000Z
+                DTEND:20260123T070000Z
+                DTSTAMP:20260111T134207Z
+                UID:260122_Yw5PlF@twicehub
+                SUMMARY:THIS IS FOR Los Angeles World Tour (day 2) @ Kia Forum
+                DESCRIPTION:Source: Twicehub
+                END:VEVENT
+                
+BEGIN:VEVENT
+                DTSTART:20260125T040000Z
+                DTEND:20260125T070000Z
+                DTSTAMP:20260111T134207Z
+                UID:260124_sxStSJ@twicehub
+                SUMMARY:THIS IS FOR Los Angeles World Tour (day 3) @ Kia Forum
+                DESCRIPTION:Source: Twicehub
+                END:VEVENT
+                
+BEGIN:VEVENT
+                DTSTART:20260129T030000Z
+                DTEND:20260129T060000Z
+                DTSTAMP:20260111T134207Z
+                UID:260128_Zim0Uu@twicehub
+                SUMMARY:THIS IS FOR Phoenix World Tour @ Mortgage Matchup Center (PHX Arena)
+                DESCRIPTION:Source: Twicehub
+                END:VEVENT
+                
+BEGIN:VEVENT
+                DTSTART:20260119T040000Z
+                DTEND:20260119T070000Z
+                DTSTAMP:20260111T134207Z
+                UID:260119_81M27c@twicehub
+                SUMMARY:THIS IS FOR North America World Tour (day 2) @ Oakland Arena
+                DESCRIPTION:Source: Twicehub
+                END:VEVENT
+                
+BEGIN:VEVENT
+                DTSTART:20260126T040000Z
+                DTEND:20260126T070000Z
+                DTSTAMP:20260111T134207Z
+                UID:260126_V4pkQS@twicehub
+                SUMMARY:THIS IS FOR Los Angeles World Tour (day 4) @ Kia Forum
+                DESCRIPTION:Source: Twicehub
+                END:VEVENT
+                
+BEGIN:VEVENT
+                DTSTART:20260111T040000Z
+                DTEND:20260111T070000Z
+                DTSTAMP:20260111T134207Z
+                UID:260111_3IJfC7@twicehub
+                SUMMARY:THIS IS FOR Vancouver World Tour (day 2) @ Rogers Arena
+                DESCRIPTION:Source: Twicehub
+                END:VEVENT
+                
+BEGIN:VEVENT
+                DTSTART:20260115T040000Z
+                DTEND:20260115T070000Z
+                DTSTAMP:20260111T134207Z
+                UID:260115_K0o1LI@twicehub
+                SUMMARY:THIS IS FOR Seattle World Tour (day 2) @ Climate Pledge Arena
+                DESCRIPTION:Source: Twicehub
+                END:VEVENT
+                
+BEGIN:VEVENT
+                DTSTART:20260122T040000Z
+                DTEND:20260122T070000Z
+                DTSTAMP:20260111T134207Z
+                UID:260122_7GEpK3@twicehub
+                SUMMARY:THIS IS FOR Los Angeles World Tour (day 1) @ Kia Forum
+                DESCRIPTION:Source: Twicehub
+                END:VEVENT
+                
+BEGIN:VEVENT
+                DTSTART:20260102T115000Z
+                DTEND:20260102T145000Z
+                DTSTAMP:20260111T134207Z
+                UID:260102_uI16C9@twicehub
+                SUMMARY:[TV] JTBC "Love Me" EPs.5 & 6 (Dahyun)
+                DESCRIPTION:Source: Twicehub
+                END:VEVENT
+                
+BEGIN:VEVENT
+                DTSTART:20260109T115000Z
+                DTEND:20260109T145000Z
+                DTSTAMP:20260111T134207Z
+                UID:260109_dGv096@twicehub
+                SUMMARY:[TV] JTBC "Love Me" EPs.7 & 8 (Dahyun)
+                DESCRIPTION:Source: Twicehub
+                END:VEVENT
+                
+BEGIN:VEVENT
+                DTSTART:20260116T115000Z
+                DTEND:20260116T145000Z
+                DTSTAMP:20260111T134207Z
+                UID:260116_qrqOGG@twicehub
+                SUMMARY:[TV] JTBC "Love Me" EPs.9 & 10 (Dahyun)
+                DESCRIPTION:Source: Twicehub
+                END:VEVENT
+                
+BEGIN:VEVENT
+                DTSTART:20260123T115000Z
+                DTEND:20260123T145000Z
+                DTSTAMP:20260111T134207Z
+                UID:260123_U8yy99@twicehub
+                SUMMARY:[TV] JTBC "Love Me" EPs.11 & 12 (Dahyun)
+                DESCRIPTION:Source: Twicehub
+                END:VEVENT
+                
+BEGIN:VEVENT
+                DTSTART:20251231T150000Z
+                DTEND:20251231T180000Z
+                DTSTAMP:20260111T134207Z
+                UID:260101_tmMtJ6@twicehub
+                SUMMARY:🩷HAPPY NEW YEAR, ONCE🩷
+                DESCRIPTION:Source: Twicehub
+                END:VEVENT
+                
+END:VCALENDAR

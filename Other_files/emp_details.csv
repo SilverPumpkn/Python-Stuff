@@ -1,0 +1,7 @@
+emp_id,first_name,last_name,dept_id,salary
+101,Alex,Johnson,10,65000
+102,Bella,Smith,20,72000
+103,Chris,Lee,10,68000
+104,Diana,Garcia,30,80000
+105,Ethan,Brown,40,59000
+106,Fiona,Wilson,,61000
